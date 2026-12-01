@@ -13,8 +13,9 @@ export const SITE_CONFIG = {
     education: "B.Sc. in 3D Animation and VFX (2023 – 2027), AAFT University of Media and Arts, Raipur",
     location: "Raipur, Chhattisgarh",
     phone: "+91 7828638613",
-    email: "ishant.edit@gmail.com",
+    email: "ishant.edit.singh@gmail.com",
     secondaryEmail: "ishant6398@gmail.com",
+    linkedin: "https://www.linkedin.com/in/ishantedit81a434229",
     languages: ["English", "Hindi"],
     experience: [
       {
